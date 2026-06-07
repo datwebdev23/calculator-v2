@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #e0e0e0;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    width: 320px;
+    padding: 25px;
+    border-radius: 25px;
+    background: #e0e0e0;
+
+    box-shadow:
+        10px 10px 20px #bebebe,
+        -10px -10px 20px #ffffff;
+
+    transition: 0.3s;
+}
+
+#themeBtn {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 20px;
+    padding: 0 15px;
+
+    border: none;
+    border-radius: 15px;
+    background: #e0e0e0;
+
+    font-size: 28px;
+    text-align: right;
+    box-sizing: border-box;
+
+    box-shadow:
+        inset 5px 5px 10px #bebebe,
+        inset -5px -5px 10px #ffffff;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button {
+    height: 55px;
+    border: none;
+    border-radius: 15px;
+    background: #e0e0e0;
+
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow:
+        5px 5px 10px #bebebe,
+        -5px -5px 10px #ffffff;
+
+    transition: 0.2s;
+}
+
+button:active {
+    box-shadow:
+        inset 5px 5px 10px #bebebe,
+        inset -5px -5px 10px #ffffff;
+}
+
+button:focus {
+    outline: none;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+#delete {
+    font-size: 16px;
+}
+
+#equal {
+    height: 55px;
+}
+
+.history {
+    margin-top: 20px;
+}
+
+.history h3 {
+    margin: 0 0 10px;
+}
+
+#historyList {
+    padding-left: 20px;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+#historyList li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Dark mode */
+.dark {
+    background: #1f1f1f;
+}
+
+.dark .calculator {
+    background: #222;
+    color: white;
+
+    box-shadow:
+        10px 10px 20px #111,
+        -10px -10px 20px #333;
+}
+
+.dark #display,
+.dark button {
+    background: #222;
+    color: white;
+
+    box-shadow:
+        5px 5px 10px #111,
+        -5px -5px 10px #333;
+}
+
+.dark #display {
+    box-shadow:
+        inset 5px 5px 10px #111,
+        inset -5px -5px 10px #333;
+}
